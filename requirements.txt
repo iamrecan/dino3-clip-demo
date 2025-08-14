@@ -1,0 +1,8 @@
+torch
+torchvision
+torchaudio
+transformers
+pillow
+faiss-cpu
+streamlit
+requests
